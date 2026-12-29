@@ -71,19 +71,19 @@
 
 **VI** — Tốc độ tải lên, tải xuống ngay trên thanh tác vụ, cạnh đồng hồ tùy chỉnh phông chữ, màu và định dạng.
 
-### 🌙 Dark11 & Windows 11 Dark
+### 🌗 Shadow11 & Windows 11 Light / Dark
 
-![Dark11](images/dark11.png)
+![Shadow11 in light and dark mode](images/shadow11.png)
 
-**EN** — Rounded corners, soft shadows, and a dark Control Panel and built-in Windows apps. A Windows 11 dark theme, icons and cursors are included too.
+**EN** — Rounded corners and soft shadows in light and dark mode. In dark mode, Control Panel and the built-in Windows apps turn dark too. Shadow11 follows the colour mode of Windows by itself. Choose the **Windows 11 Light** or **Windows 11 Dark** theme; icons and cursors are included. (Shadow11 was called Dark11 before version 1.5.8.)
 
-**VI** — Góc bo tròn, bóng đổ mềm, nền tối cho Control Panel và các ứng dụng có sẵn của Windows. Kèm theme tối, icon và con trỏ kiểu Windows 11.
+**VI** — Góc bo tròn và bóng đổ mềm trên cả giao diện sáng lẫn tối. Ở chế độ tối, Control Panel và các ứng dụng có sẵn của Windows cũng tối theo. Shadow11 tự nhận chế độ màu của Windows. Chọn theme **Windows 11 Light** hoặc **Windows 11 Dark**, kèm icon và con trỏ kiểu Windows 11. (Trước bản 1.5.8, Shadow11 có tên là Dark11.)
 
 ### ✨ TrayIcon11
 
-**EN** — Sharp white tray icons for Orca and FxSound.
+**EN** — Sharp tray icons for Orca and FxSound: white on a dark taskbar, dark on a light one.
 
-**VI** — Icon trắng, sắc nét cho Orca và FxSound ở khay hệ thống.
+**VI** — Icon sắc nét cho Orca và FxSound ở khay hệ thống: trắng trên thanh tác vụ tối, đen trên thanh tác vụ sáng.
 
 ---
 
@@ -95,7 +95,7 @@
 
 1. Download the `.exe` file from the [latest release](https://github.com/traingheothoidai/11for10-download/releases/latest) and open it.
 2. On the **Ứng dụng** (Apps) page, choose the apps you want.
-3. On the **Windows 11 Dark** page, choose the appearance parts you want. They change Windows system files, so save your work and let the installer check for a restore point first.
+3. On the **Windows 11** page, choose the appearance parts you want, including the **Windows 11 Light** or **Windows 11 Dark** theme. They change Windows system files, so save your work and let the installer check for a restore point first.
 4. Click **Cài đặt** (Install).
 
 The installer is in Vietnamese. To change, update or remove any part later, open **11for10** from the Start menu.
@@ -106,7 +106,7 @@ The installer is in Vietnamese. To change, update or remove any part later, open
 
 | Always free | Paid, with a 14-day free trial |
 |---|---|
-| Clock11, Dark11, Windows 11 theme and icons, SecureUxTheme | Explorer11, Notepad11, TaskManager11, NetSpeed11, ScreenShot11, Clipboard11, TrayIcon11 |
+| Clock11, Shadow11, Windows 11 theme and icons, SecureUxTheme | Explorer11, Notepad11, TaskManager11, NetSpeed11, ScreenShot11, Clipboard11, TrayIcon11 |
 
 One key unlocks every paid app on 2 PCs and never expires. To buy a key, message [facebook.com/huynhkimtoan](https://www.facebook.com/huynhkimtoan), then open 11for10 and choose **Nhập key** (Enter key).
 
@@ -146,7 +146,7 @@ One key unlocks every paid app on 2 PCs and never expires. To buy a key, message
 
 1. Tải tệp `.exe` ở [bản mới nhất](https://github.com/traingheothoidai/11for10-download/releases/latest) rồi mở lên.
 2. Ở trang **Ứng dụng**, chọn những ứng dụng bạn cần.
-3. Ở trang **Windows 11 Dark**, chọn các phần giao diện bạn thích. Phần này thay đổi tệp hệ thống của Windows, nên hãy lưu công việc và để bộ cài kiểm tra điểm khôi phục trước.
+3. Ở trang **Windows 11**, chọn các phần giao diện bạn thích, gồm theme **Windows 11 Light** hoặc **Windows 11 Dark**. Phần này thay đổi tệp hệ thống của Windows, nên hãy lưu công việc và để bộ cài kiểm tra điểm khôi phục trước.
 4. Bấm **Cài đặt**.
 
 Khi cần đổi, cập nhật hoặc gỡ từng phần, mở **11for10** trong menu Start.
@@ -157,7 +157,7 @@ Khi cần đổi, cập nhật hoặc gỡ từng phần, mở **11for10** trong
 
 | Luôn miễn phí | Trả phí, dùng thử 14 ngày |
 |---|---|
-| Clock11, Dark11, theme và icon Windows 11, SecureUxTheme | Explorer11, Notepad11, TaskManager11, NetSpeed11, ScreenShot11, Clipboard11, TrayIcon11 |
+| Clock11, Shadow11, theme và icon Windows 11, SecureUxTheme | Explorer11, Notepad11, TaskManager11, NetSpeed11, ScreenShot11, Clipboard11, TrayIcon11 |
 
 Một key mở tất cả ứng dụng trả phí trên 2 máy và không hết hạn. Để mua key, nhắn tin tới [facebook.com/huynhkimtoan](https://www.facebook.com/huynhkimtoan), sau đó mở 11for10 và chọn **Nhập key**.
 
@@ -191,8 +191,8 @@ Một key mở tất cả ứng dụng trả phí trên 2 máy và không hết 
 
 ## Credits / Ghi nhận
 
-Clock11 is based on **T-Clock Redux**. Dark11 is free software under **GPL-3.0**, with its source code inside the program, and builds on a **Windhawk** community mod and **MinHook**. The appearance pack also uses **SecureUxTheme** by namazso, **OldNewExplorer**, icons by **niivu** and the **Obsidian** cursors. All rights belong to their authors.
+Clock11 is based on **T-Clock Redux**. Shadow11 is free software under **GPL-3.0**, with its source code inside the program, and builds on a **Windhawk** community mod and **MinHook**. The appearance pack also uses **SecureUxTheme** by namazso, **OldNewExplorer**, icons by **niivu** and the **Obsidian** cursors. All rights belong to their authors.
 
-Clock11 phát triển từ **T-Clock Redux**. Dark11 là phần mềm tự do theo **GPL-3.0**, có sẵn mã nguồn trong chương trình, dựa trên một bản mod của cộng đồng **Windhawk** và **MinHook**. Bộ giao diện còn dùng **SecureUxTheme** của namazso, **OldNewExplorer**, icon của **niivu** và con trỏ **Obsidian**. Bản quyền thuộc về các tác giả.
+Clock11 phát triển từ **T-Clock Redux**. Shadow11 là phần mềm tự do theo **GPL-3.0**, có sẵn mã nguồn trong chương trình, dựa trên một bản mod của cộng đồng **Windhawk** và **MinHook**. Bộ giao diện còn dùng **SecureUxTheme** của namazso, **OldNewExplorer**, icon của **niivu** và con trỏ **Obsidian**. Bản quyền thuộc về các tác giả.
 
 <sub>11for10 is an independent project, not affiliated with Microsoft. Pictures are illustrations with sample data. · 11for10 là dự án độc lập, không liên kết với Microsoft. Hình ảnh mang tính minh họa, dùng dữ liệu mẫu.</sub>
