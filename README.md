@@ -39,7 +39,7 @@ Trải nghiệm Windows 11 trên Windows 10
 
 | App | What it does | Shortcut |
 | --- | --- | --- |
-| **Explorer11** | Tabs in File Explorer, each with its own back and forward history | `Ctrl+T`, `Ctrl+Shift+T` |
+| **Explorer11** | Tabs in File Explorer, each with its own back and forward history, and a bookmarks bar for your folders | `Ctrl+T`, `Ctrl+Shift+T`, `Ctrl+Shift+D` |
 | **Notepad11** | Text editor with tabs, find and replace, and encrypted drafts of unsaved notes | |
 | **TaskManager11** | CPU, GPU, memory, disk, network and processes | `Ctrl+Shift+Esc` |
 | **ScreenShot11** | Capture and mark up the screen, record video with computer sound and a red pointer, capture long scrolling pages | `Ctrl+Shift+S` |
@@ -138,7 +138,7 @@ Xem hình ảnh ở mục [Screenshots](#screenshots).
 
 | Ứng dụng | Chức năng | Phím tắt |
 | --- | --- | --- |
-| **Explorer11** | Thêm tab vào File Explorer, mỗi tab có lịch sử lùi và tiến riêng | `Ctrl+T`, `Ctrl+Shift+T` |
+| **Explorer11** | Thêm tab vào File Explorer, mỗi tab có lịch sử lùi và tiến riêng, có thanh dấu trang cho thư mục hay dùng | `Ctrl+T`, `Ctrl+Shift+T`, `Ctrl+Shift+D` |
 | **Notepad11** | Soạn thảo nhiều tab, tìm và thay thế, giữ bản nháp mã hóa cho ghi chú chưa lưu | |
 | **TaskManager11** | Theo dõi CPU, GPU, RAM, ổ đĩa, mạng và tiến trình | `Ctrl+Shift+Esc` |
 | **ScreenShot11** | Chụp và đánh dấu màn hình, quay video kèm âm thanh máy tính và chấm đỏ chỉ dẫn, chụp cuộn trang dài | `Ctrl+Shift+S` |
