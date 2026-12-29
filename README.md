@@ -5,7 +5,8 @@
 # 11for10
 
 **The best parts of Windows 11, on Windows 10.**<br>
-**Những gì hay nhất của Windows 11, ngay trên Windows 10.**
+**Những gì hay nhất của Windows 11, ngay trên Windows 10.**<br>
+**100% free · Miễn phí toàn bộ**
 
 [![Download](https://img.shields.io/badge/Download-T%E1%BA%A3i%20v%E1%BB%81-0067C0?style=for-the-badge)](https://github.com/traingheothoidai/11for10-download/releases/latest)
 
@@ -15,9 +16,9 @@
 
 </div>
 
-11for10 puts eight small apps and a complete Windows 11 look into one installer. Choose what you need, remove any part whenever you like.
+11for10 puts eight small apps and a complete Windows 11 look into one installer. Choose what you need, remove any part whenever you like. Everything is free for everyone.
 
-11for10 gom tám ứng dụng nhỏ gọn và trọn bộ giao diện Windows 11 vào một bộ cài. Cần gì cài nấy, gỡ riêng từng phần lúc nào cũng được.
+11for10 gom tám ứng dụng nhỏ gọn và trọn bộ giao diện Windows 11 vào một bộ cài. Cần gì cài nấy, gỡ riêng từng phần lúc nào cũng được. Miễn phí toàn bộ, cho tất cả mọi người.
 
 ---
 
@@ -102,13 +103,11 @@ The installer is in Vietnamese. To change, update or remove any part later, open
 
 **Requirements:** Windows 10 64-bit with .NET Framework 4.8. The appearance parts need Windows 10 22H2.
 
-### Free and paid
+### Free for everyone
 
-| Always free | Paid, with a 14-day free trial |
-|---|---|
-| Clock11, Shadow11, Windows 11 theme and icons, SecureUxTheme | Explorer11, Notepad11, TaskManager11, NetSpeed11, ScreenShot11, Clipboard11, TrayIcon11 |
+Since version 1.6.0, every app and every appearance part of 11for10 is free. No key, no trial, no limit on the number of PCs. Share it with anyone you like.
 
-One key unlocks every paid app on 2 PCs and never expires. To buy a key, message [facebook.com/huynhkimtoan](https://www.facebook.com/huynhkimtoan), then open 11for10 and choose **Nhập key** (Enter key).
+**Already have a key?** Just update to the latest version. The old key is removed from your PC automatically, and your settings and drafts stay. Thank you for supporting 11for10 from the start!
 
 ### Questions
 
@@ -127,7 +126,7 @@ One key unlocks every paid app on 2 PCs and never expires. To buy a key, message
 <details>
 <summary><b>Does it work without internet?</b></summary>
 
-<br>Yes. The trial needs no connection. A paid key needs internet to activate, and then again at least once every 60 days.
+<br>Yes. Every app works offline. Only checking for and downloading a new release needs internet.
 </details>
 
 <details>
@@ -153,13 +152,11 @@ Khi cần đổi, cập nhật hoặc gỡ từng phần, mở **11for10** trong
 
 **Yêu cầu:** Windows 10 64-bit, .NET Framework 4.8. Phần giao diện cần Windows 10 22H2.
 
-### Miễn phí và trả phí
+### Miễn phí cho mọi người
 
-| Luôn miễn phí | Trả phí, dùng thử 14 ngày |
-|---|---|
-| Clock11, Shadow11, theme và icon Windows 11, SecureUxTheme | Explorer11, Notepad11, TaskManager11, NetSpeed11, ScreenShot11, Clipboard11, TrayIcon11 |
+Từ bản 1.6.0, tất cả ứng dụng và phần giao diện của 11for10 đều miễn phí. Không cần key, không giới hạn thời gian hay số máy. Bạn cứ thoải mái chia sẻ cho người khác.
 
-Một key mở tất cả ứng dụng trả phí trên 2 máy và không hết hạn. Để mua key, nhắn tin tới [facebook.com/huynhkimtoan](https://www.facebook.com/huynhkimtoan), sau đó mở 11for10 và chọn **Nhập key**.
+**Bạn đang dùng key?** Chỉ cần cập nhật lên bản mới nhất. Key cũ trong máy tự được xóa, tùy chọn và bản nháp vẫn giữ nguyên. Cảm ơn bạn đã ủng hộ 11for10 từ những ngày đầu!
 
 ### Câu hỏi thường gặp
 
@@ -178,7 +175,7 @@ Một key mở tất cả ứng dụng trả phí trên 2 máy và không hết 
 <details>
 <summary><b>Không có internet có dùng được không?</b></summary>
 
-<br>Được. Dùng thử không cần mạng. Key trả phí cần mạng khi kích hoạt, sau đó ít nhất 60 ngày một lần.
+<br>Được. Mọi ứng dụng đều chạy không cần mạng. Chỉ khi kiểm tra và tải bản mới mới cần internet.
 </details>
 
 <details>
