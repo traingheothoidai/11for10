@@ -7,11 +7,11 @@
 **The Windows 11 experience for Windows 10**<br>
 Trải nghiệm Windows 11 trên Windows 10
 
-[![Latest release](https://img.shields.io/github/v/release/traingheothoidai/11for10-download?style=flat-square&label=release&color=0067C0)](https://github.com/traingheothoidai/11for10-download/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/traingheothoidai/11for10-download/total?style=flat-square&color=0067C0)](https://github.com/traingheothoidai/11for10-download/releases)
+[![Latest release](https://img.shields.io/github/v/release/traingheothoidai/11for10?style=flat-square&label=release&color=0067C0)](https://github.com/traingheothoidai/11for10/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/traingheothoidai/11for10/total?style=flat-square&color=0067C0)](https://github.com/traingheothoidai/11for10/releases)
 ![Windows 10 x64](https://img.shields.io/badge/Windows%2010-x64-0067C0?style=flat-square)
 
-**[Download / Tải về](https://github.com/traingheothoidai/11for10-download/releases/latest)**
+**[Download / Tải về](https://github.com/traingheothoidai/11for10/releases/latest)**
 
 [English](#english) | [Tiếng Việt](#tiếng-việt) | [Credits](#credits)
 
@@ -77,7 +77,7 @@ Trải nghiệm Windows 11 trên Windows 10
 
 ### Installation
 
-1. Download the `.exe` file from the [latest release](https://github.com/traingheothoidai/11for10-download/releases/latest) and open it.
+1. Download the `.exe` file from the [latest release](https://github.com/traingheothoidai/11for10/releases/latest) and open it.
 2. On the apps page, choose the apps you want.
 3. On the **Windows 11** page, choose the appearance parts you want.
 4. Click **Install**. To change, update or remove any part later, open **11for10** from the Start menu.
@@ -167,7 +167,7 @@ Xem hình ảnh ở mục [Screenshots](#screenshots).
 
 ### Cài đặt
 
-1. Tải tệp `.exe` ở [bản mới nhất](https://github.com/traingheothoidai/11for10-download/releases/latest) rồi mở lên.
+1. Tải tệp `.exe` ở [bản mới nhất](https://github.com/traingheothoidai/11for10/releases/latest) rồi mở lên.
 2. Ở trang **Ứng dụng**, chọn ứng dụng bạn cần.
 3. Ở trang **Windows 11**, chọn phần giao diện bạn muốn.
 4. Bấm **Cài đặt**. Khi cần đổi, cập nhật hoặc gỡ từng phần, mở **11for10** trong menu Start.
