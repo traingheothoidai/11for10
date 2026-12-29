@@ -55,7 +55,7 @@ Trải nghiệm Windows 11 trên Windows 10
 | **Windows 11 Light / Dark** | Complete light and dark themes |
 | **Shadow11** | Rounded corners, soft shadows for windows, menus and the taskbar, and dark built-in Windows apps in dark mode |
 | **Windows 11 icons** | Replaces the system icons; the originals can be restored at any time |
-| **Obsidian cursors** | A matching set of 15 mouse cursors |
+| **Obsidian cursors** | A matching set of 15 mouse cursors, also on the sign-in screen |
 | **OldNewExplorer** | A cleaner File Explorer window |
 
 ### Screenshots
@@ -154,7 +154,7 @@ Xem hình ảnh ở mục [Screenshots](#screenshots).
 | **Windows 11 Light / Dark** | Trọn bộ theme sáng và tối |
 | **Shadow11** | Bo góc, đổ bóng mềm cho cửa sổ, menu và thanh tác vụ; làm tối ứng dụng có sẵn của Windows ở chế độ tối |
 | **Icon Windows 11** | Thay icon hệ thống, khôi phục icon gốc bất cứ lúc nào |
-| **Con trỏ Obsidian** | Bộ 15 con trỏ chuột đồng bộ |
+| **Con trỏ Obsidian** | Bộ 15 con trỏ chuột đồng bộ, dùng cả ở màn hình đăng nhập |
 | **OldNewExplorer** | Cửa sổ File Explorer gọn hơn |
 
 ### Yêu cầu hệ thống
